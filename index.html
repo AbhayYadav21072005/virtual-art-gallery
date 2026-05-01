@@ -1,0 +1,44 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Art Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎨 Virtual Art Gallery</h1>
+    <p>Explore Masterpieces in a 3D Virtual Space</p>
+</header>
+
+<div class="gallery-container">
+
+    <button class="nav-btn" onclick="prevArt()">⏮ Prev</button>
+
+    <div class="gallery-room">
+        <img id="artImage" src="images/art1.png" alt="Artwork">
+        <div class="info-box">
+            <h2 id="artTitle">Modern Colors</h2>
+            <p id="artDesc">An abstract blend of vibrant emotions.</p>
+            <button onclick="zoomArt()">🔍 Zoom</button>
+        </div>
+    </div>
+
+    <button class="nav-btn" onclick="nextArt()">Next ⏭</button>
+
+</div>
+
+<footer>
+    <p>Created using HTML, CSS & JavaScript</p>
+</footer>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
